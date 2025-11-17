@@ -1,0 +1,26 @@
+body {
+    background-image: url(https://avatars.mds.yandex.net/i?id=fa7cee8fe833af1b91f040d5f46340fbd4137355-5233217-images-thumbs&n=13);
+    background-repeat: no-repeat;
+    background-size: 100vw 100vh;
+}
+div {
+    margin-top: 320px;
+    background-image: url(aaa.png);
+    width: 500px;
+    height: 300px;
+    clip-path: inset(10%);
+    animation-name: anim;
+    background-size: 100%;
+    background-repeat: no-repeat;
+
+    animation-duration: 5s;
+    position: fixed;
+}
+@keyframes anim{
+    0% {
+        left: 0%;
+    }
+    50% {
+        left: 90%;
+    }
+}
